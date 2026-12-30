@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Privacy policy | Narde: Day &amp; Night</title><meta name="description" content="Privacy policy of Narde: Day and Night. The game collects no personal data.">
+<link rel="icon" href="/assets/favicon.png"><link rel="stylesheet" href="/assets/style.css"></head>
+<body><header><nav aria-label="Language"><button type="button" data-l="en" lang="en">English</button><button type="button" data-l="uk" lang="uk">Українська</button></nav>
+<img src="/assets/icon.png" alt="Narde: Day &amp; Night" width="132" height="132"></header>
+<main><article lang="en"><h1>Privacy policy</h1><p class="note">Narde: Day &amp; Night for iPhone and iPad. Effective December 30, 2026.</p>
+<p><strong>The game does not collect, share or sell any personal data.</strong></p>
+<h2>What the game does not have</h2><p>There is no sign-up, no advertising, no analytics and no third-party trackers. The game works without an internet connection.</p>
+<h2>What stays on your device</h2><p>Your current game, score and chosen language are stored only on your device. We cannot see them. They are removed when you delete the app.</p>
+<h2>If you write to us</h2><p>We receive your email address and whatever you include in the message. We use them only to reply and to fix the problem. Ask us at any time and we will delete the conversation.</p>
+<h2>These web pages</h2><p>They are hosted on GitHub Pages and set no cookies of their own. GitHub may log visitors’ IP addresses for security, as described in its <a href="https://docs.github.com/site-policy/privacy-policies/github-privacy-statement">privacy statement</a>.</p>
+<h2>Changes</h2><p>If a future version handles data differently, for example by showing ads, we will update this page and its date before that version is released.</p>
+<h2>Contact</h2><p>Questions or a request to delete a conversation:</p><a class="mail" href="mailto:nardy.daynight@gmail.com">nardy.daynight@gmail.com</a>
+<p><a href="/nardy/#en">Support</a></p></article>
+<article lang="uk"><h1>Політика конфіденційності</h1><p class="note">«Нарди: День і Ніч» для iPhone та iPad. Діє з 30 грудня 2026 року.</p>
+<p><strong>Гра не збирає, не передає й не продає жодних персональних даних.</strong></p>
+<h2>Чого в грі немає</h2><p>Немає реєстрації, реклами, аналітики та сторонніх трекерів. Гра працює без інтернету.</p>
+<h2>Що зберігається на пристрої</h2><p>Поточна партія, рахунок і вибрана мова зберігаються лише на вашому пристрої. Ми їх не бачимо. Вони зникають, коли ви видаляєте застосунок.</p>
+<h2>Якщо ви нам напишете</h2><p>Ми отримаємо вашу адресу пошти й усе, що ви додасте до листа. Використаємо це лише для відповіді та виправлення проблеми. На ваше прохання видалимо листування.</p>
+<h2>Ці вебсторінки</h2><p>Вони розміщені на GitHub Pages і не створюють власних файлів cookie. GitHub може записувати IP-адреси відвідувачів заради безпеки, як описано в його <a href="https://docs.github.com/site-policy/privacy-policies/github-privacy-statement">положенні про конфіденційність</a>.</p>
+<h2>Зміни</h2><p>Якщо майбутня версія працюватиме з даними інакше, наприклад показуватиме рекламу, ми оновимо цю сторінку й дату до виходу такої версії.</p>
+<h2>Контакти</h2><p>Питання або прохання видалити листування:</p><a class="mail" href="mailto:nardy.daynight@gmail.com">nardy.daynight@gmail.com</a>
+<p><a href="/nardy/#uk">Підтримка</a></p></article></main>
+<script>
+const parts=document.querySelectorAll('main [lang]'),tabs=document.querySelectorAll('nav button');
+function show(l){parts.forEach(p=>p.hidden=p.lang!==l);tabs.forEach(b=>b.setAttribute('aria-pressed',b.dataset.l===l));document.documentElement.lang=l;document.title=document.querySelector('main [lang='+l+'] h1').textContent+' | Narde: Day & Night'}
+tabs.forEach(b=>b.onclick=()=>show(b.dataset.l));
+show(location.hash==='#uk'||location.hash!=='#en'&&navigator.languages.some(x=>x.startsWith('uk'))?'uk':'en');
+</script></body></html>

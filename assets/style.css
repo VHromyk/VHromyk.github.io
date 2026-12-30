@@ -1,0 +1,20 @@
+@font-face{font-family:Unbounded;font-weight:800;src:url(/assets/unbounded.woff2) format("woff2");font-display:swap}
+@font-face{font-family:Onest;font-weight:500;src:url(/assets/onest.woff2) format("woff2");font-display:swap}
+@font-face{font-family:Onest;font-weight:700;src:url(/assets/onest-bold.woff2) format("woff2");font-display:swap}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:#fff8ea;color:#22143a;font:500 17px/1.6 Onest,system-ui,sans-serif}
+header{background:linear-gradient(168deg,#17183f 0 49.7%,#ffe9b0 49.8% 50.3%,#ff9a5c 50.4%);padding:28px 20px 34px;text-align:center}
+header img{width:132px;height:132px;border-radius:30px;display:block;margin:18px auto 0;box-shadow:0 10px 28px #14061e80}
+nav{display:flex;justify-content:center;gap:8px}
+nav button{font:700 16px Onest,system-ui,sans-serif;min-height:44px;padding:0 18px;border-radius:14px;border:2px solid #dde3ff;background:transparent;color:#fff;cursor:pointer}
+nav button[aria-pressed=true]{background:#ffc23d;border-color:#ffc23d;color:#22143a}
+:focus-visible{outline:3px solid #d9421e;outline-offset:3px}
+main{max-width:680px;margin:0 auto;padding:34px 20px 64px}
+h1{font:800 clamp(27px,6.4vw,40px)/1.18 Unbounded,system-ui,sans-serif;margin:0 0 14px;overflow-wrap:anywhere}
+h2{font:700 21px/1.3 Onest,system-ui,sans-serif;color:#b92f12;margin:32px 0 6px}
+p,ul{margin:0 0 12px}ul{padding-left:22px}
+a{color:#a92a10;text-underline-offset:3px}
+.mail{display:inline-block;background:#d9421e;color:#fff;font-weight:700;text-decoration:none;padding:13px 20px;border-radius:14px;margin:4px 0 12px;overflow-wrap:anywhere}
+.note{color:#5d5070;font-size:16px}
+[hidden]{display:none}

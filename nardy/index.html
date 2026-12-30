@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Support | Narde: Day &amp; Night</title><meta name="description" content="Support for Narde: Day and Night, a long narde game for iPhone and iPad.">
+<link rel="icon" href="/assets/favicon.png"><link rel="stylesheet" href="/assets/style.css"></head>
+<body><header><nav aria-label="Language"><button type="button" data-l="en" lang="en">English</button><button type="button" data-l="uk" lang="uk">Українська</button></nav>
+<img src="/assets/icon.png" alt="Narde: Day &amp; Night" width="132" height="132"></header>
+<main><article lang="en"><h1>Narde: Day &amp; Night</h1>
+<p>Long narde for iPhone and iPad. Play the bot or a friend on one screen.</p>
+<h2>Contact support</h2><p>Found a bug or have an idea? Write to us:</p>
+<a class="mail" href="mailto:nardy.daynight@gmail.com?subject=Narde%3A%20Day%20%26%20Night">nardy.daynight@gmail.com</a>
+<p>For a bug, please add your device model, iOS version and what happened just before it. A screenshot helps a lot.</p>
+<h2>How do I move?</h2><p>Roll the dice, tap a highlighted checker, then tap one of the marked points. When you have no moves left, tap Done.</p>
+<h2>Why can’t I move this checker?</h2><p>Only one checker per turn may leave the starting stack, and points with an opposing checker are closed. All rules are under Rules on the main screen.</p>
+<h2>Can I undo a move?</h2><p>Yes, tap the arrow until you tap Done.</p>
+<h2>How do I change the language?</h2><p>Tap the language name at the bottom of the main screen.</p>
+<h2>Will my game be saved?</h2><p>Yes, on your device. Tap Resume game on the main screen. If you delete the app, the saved game goes with it.</p>
+<p><a href="/nardy/privacy/#en">Privacy policy</a></p></article>
+<article lang="uk"><h1>Нарди: День і Ніч</h1>
+<p>Довгі нарди для iPhone та iPad. Грайте з ботом або вдвох на одному екрані.</p>
+<h2>Написати в підтримку</h2><p>Знайшли помилку чи маєте ідею? Напишіть нам:</p>
+<a class="mail" href="mailto:nardy.daynight@gmail.com?subject=%D0%9D%D0%B0%D1%80%D0%B4%D0%B8%3A%20%D0%94%D0%B5%D0%BD%D1%8C%20%D1%96%20%D0%9D%D1%96%D1%87">nardy.daynight@gmail.com</a>
+<p>Якщо це помилка, додайте модель пристрою, версію iOS і що сталося перед нею. Дуже допоможе знімок екрана.</p>
+<h2>Як ходити?</h2><p>Киньте кубики, торкніться підсвіченої шашки, а потім одного з позначених пунктів. Коли ходів не лишиться, натисніть «Готово».</p>
+<h2>Чому ця шашка не ходить?</h2><p>За хід зі стартової стопки можна зняти лише одну шашку, а пункти із шашкою суперника закриті. Усі правила є на головному екрані в розділі «Правила».</p>
+<h2>Чи можна скасувати хід?</h2><p>Так, натискайте стрілку, доки не натиснули «Готово».</p>
+<h2>Як змінити мову?</h2><p>Торкніться назви мови внизу головного екрана.</p>
+<h2>Чи збережеться партія?</h2><p>Так, на вашому пристрої. Натисніть «Продовжити партію» на головному екрані. Якщо видалити застосунок, збереження теж зникне.</p>
+<p><a href="/nardy/privacy/#uk">Політика конфіденційності</a></p></article></main>
+<script>
+const parts=document.querySelectorAll('main [lang]'),tabs=document.querySelectorAll('nav button');
+function show(l){parts.forEach(p=>p.hidden=p.lang!==l);tabs.forEach(b=>b.setAttribute('aria-pressed',b.dataset.l===l));document.documentElement.lang=l;document.title=document.querySelector('main [lang='+l+'] h1').textContent+' | Narde: Day & Night'}
+tabs.forEach(b=>b.onclick=()=>show(b.dataset.l));
+show(location.hash==='#uk'||location.hash!=='#en'&&navigator.languages.some(x=>x.startsWith('uk'))?'uk':'en');
+</script></body></html>
